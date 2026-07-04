@@ -1,0 +1,21 @@
+IVOverflow Project Requirements
+===============================
+
+System requirements:
+- Node.js 18 or newer
+- npm 9 or newer
+- Internet access for npm install
+
+Application requirements:
+- MongoDB Atlas access is already configured in the backend
+- No local MongoDB installation is required
+
+Dependency management:
+- Backend dependencies are installed from backend/package.json
+- Backend versions are locked in backend/package-lock.json
+- Frontend dependencies are installed from frontend/package.json
+- Frontend versions are locked in frontend/package-lock.json
+
+Install commands:
+- Backend: npm install
+- Frontend: npm install

@@ -30,11 +30,14 @@ Make sure these are installed on the computer:
 
 - Node.js 18+ recommended
 - npm
-- MongoDB access
 
-MongoDB can be:
-- a local MongoDB server
-- or MongoDB Atlas
+There is also a [requirements.txt] file in the project root with the general environment requirements.
+
+Important:
+- the actual project dependencies are installed from `package.json`
+- the exact dependency versions are locked by `package-lock.json`
+- this is what makes installation faster and more consistent 
+- MongoDB access
 
 ## Backend Setup
 
