@@ -1,0 +1,33 @@
+.vote-controls {
+  display: grid;
+  gap: 0.45rem;
+  justify-items: center;
+  align-content: start;
+}
+
+.vote-controls__button {
+  width: 2.6rem;
+  height: 2.6rem;
+  border: none;
+  border-radius: 16px;
+  background: rgba(20, 33, 61, 0.08);
+  color: var(--color-ink);
+  font-size: 1rem;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.vote-controls__button:hover:not(:disabled) {
+  background: rgba(247, 127, 0, 0.18);
+  transform: translateY(-1px);
+}
+
+.vote-controls__button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.vote-controls__score {
+  min-width: 2rem;
+  text-align: center;
+  font-weight: 700;
+}

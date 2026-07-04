@@ -1,0 +1,13 @@
+.question-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.question-list__empty {
+  background: var(--color-surface);
+  border: 1px dashed var(--color-line);
+  border-radius: var(--radius-card);
+  padding: 2rem;
+  color: var(--color-muted);
+  text-align: center;
+}

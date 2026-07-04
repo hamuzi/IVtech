@@ -1,0 +1,28 @@
+.answer-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.answer-list__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.answer-list__header h2 {
+  margin: 0;
+  font-size: 1.7rem;
+}
+
+.answer-list__header span {
+  color: var(--color-muted);
+}
+
+.answer-list__empty {
+  background: var(--color-surface);
+  border: 1px dashed var(--color-line);
+  border-radius: var(--radius-card);
+  padding: 2rem;
+  color: var(--color-muted);
+  text-align: center;
+}

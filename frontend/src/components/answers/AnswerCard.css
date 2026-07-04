@@ -1,0 +1,35 @@
+.answer-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+  padding: 1.25rem;
+}
+
+.answer-card__body {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.answer-card__meta,
+.answer-card__footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--color-muted);
+  font-size: 0.88rem;
+}
+
+.answer-card__body p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 640px) {
+  .answer-card {
+    grid-template-columns: 1fr;
+  }
+}
